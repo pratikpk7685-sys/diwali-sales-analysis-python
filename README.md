@@ -47,8 +47,8 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 | File | Description |
 |---|---|
-| `Diwali_Sales_Analysis.ipynb` | Analysis notebook |
-| `Diwali_Sales_Slides.pdf` | [Summary slides](Diwali_Sales_Slides.pdf) |
+| `Diwali_Sales_Analysis.ipynb` | [Analysis notebook](https://github.com/pratikpk7685-sys/diwali-sales-analysis-python/blob/main/Diwali_Sales_Analysis_Python_Code.ipynb) |
+| `Diwali_Sales_Slides.pdf` | [Summary slides](https://github.com/pratikpk7685-sys/diwali-sales-analysis-python/blob/main/Diwali_Sales_Slides.pdf) |
 
 ## How to Run
 
